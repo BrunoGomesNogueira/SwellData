@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { User, Copy, Check, ChevronDown, ChevronUp, Download } from 'lucide-react';
-import logo from '../../assets/logo.png';
+import SwellLogo from './figma/SwellLogo';
 import {
   BarChart, Bar, LineChart, Line, PieChart, Pie, Cell,
   XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer
@@ -275,8 +275,8 @@ export function ChatMessage({ message, onSuggestionClick }: ChatMessageProps) {
             <User className="size-3.5" />
           </div>
         ) : (
-          <div className="size-7 rounded-full bg-white border border-slate-200 flex items-center justify-center p-1">
-            <img src={logo} alt="Copilot" className="size-full object-contain" />
+            <div className="size-7 rounded-full bg-white border border-slate-200 flex items-center justify-center p-1">
+            <SwellLogo className="size-full object-contain" ariaLabel="SwellQuery" />
           </div>
         )}
       </div>
@@ -285,7 +285,7 @@ export function ChatMessage({ message, onSuggestionClick }: ChatMessageProps) {
       <div className="flex-1 min-w-0 space-y-2">
         <div className="flex items-center gap-2">
           <span className="text-xs font-semibold text-slate-700">
-            {isUser ? 'Você' : 'Copilot'}
+            {isUser ? 'Você' : 'SwellQuery'}
           </span>
           {!isUser && message.mode && message.mode !== 'normal' && (
             <ModeBadge mode={message.mode} />

@@ -4,7 +4,7 @@ import {
   PieChart, Pie, Cell, Tooltip, ResponsiveContainer,
   BarChart, Bar, XAxis, YAxis, CartesianGrid,
 } from 'recharts';
-import logo from '../../assets/logo.png';
+import SwellLogo from './figma/SwellLogo';
 
 const API_URL = (import.meta.env.VITE_API_URL as string ?? 'http://localhost:8000').replace(/\/$/, '');
 
@@ -184,9 +184,9 @@ export function Dashboard({ onQuestionClick }: DashboardProps) {
       {/* Header */}
       <div className="text-center space-y-3">
         <div className="size-14 rounded-2xl bg-[#003366] flex items-center justify-center p-2.5 mx-auto">
-          <img src={logo} alt="Contabilizei" className="size-full object-contain" />
+          <SwellLogo className="size-full object-contain" ariaLabel="SwellQuery" />
         </div>
-        <h2 className="text-xl font-semibold text-slate-900">Copilot Contabilizei</h2>
+        <h2 className="text-xl font-semibold text-slate-900">SwellQuery</h2>
         <p className="text-sm text-slate-500 max-w-xs">
           Visão geral da sua base. Clique em qualquer card para explorar.
         </p>

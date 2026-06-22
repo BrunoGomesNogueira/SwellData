@@ -1,5 +1,5 @@
 import { RotateCcw, Download } from 'lucide-react';
-import logo from '../../assets/logo.png';
+import SwellLogo from './figma/SwellLogo';
 
 interface ChatHeaderProps {
   onNewChat?: () => void;
@@ -15,11 +15,11 @@ export function ChatHeader({ onNewChat, onExport, hasMessages, isExporting }: Ch
         {/* Identidade */}
         <div className="flex items-center gap-3">
           <div className="size-8 rounded-lg bg-[#003366] flex items-center justify-center p-1.5">
-            <img src={logo} alt="Contabilizei" className="size-full object-contain" />
+            <SwellLogo className="size-full object-contain" ariaLabel="SwellQuery" />
           </div>
           <div>
             <h1 className="text-sm font-semibold text-slate-900 leading-tight">
-              Copilot Contabilizei
+              SwellQuery
             </h1>
             <p className="text-[11px] text-slate-400 leading-tight">Databricks Genie</p>
           </div>
