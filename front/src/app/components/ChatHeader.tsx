@@ -14,12 +14,12 @@ export function ChatHeader({ onNewChat, onExport, hasMessages, isExporting }: Ch
       <div className="max-w-3xl mx-auto flex items-center justify-between">
         {/* Identidade */}
         <div className="flex items-center gap-3">
-          <div className="size-8 rounded-lg bg-[#003366] flex items-center justify-center p-1.5">
-            <SwellLogo className="size-full object-contain" ariaLabel="SwellQuery" />
+          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-white p-1 shadow-sm">
+            <SwellLogo className="h-full w-full object-contain" ariaLabel="SwellData" />
           </div>
           <div>
             <h1 className="text-sm font-semibold text-slate-900 leading-tight">
-              SwellQuery
+              SwellData
             </h1>
             <p className="text-[11px] text-slate-400 leading-tight">Databricks Genie</p>
           </div>

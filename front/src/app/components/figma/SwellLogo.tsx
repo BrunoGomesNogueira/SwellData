@@ -1,7 +1,7 @@
 import React from 'react';
 
 export default function SwellLogo(props: React.SVGProps<SVGSVGElement> & { ariaLabel?: string }) {
-  const { ariaLabel = 'SwellQuery', className, ...rest } = props;
+  const { ariaLabel = 'SwellData', className, ...rest } = props;
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"

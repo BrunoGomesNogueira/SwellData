@@ -211,5 +211,5 @@ front/node_modules/
 front/dist/
 front/.env
 
-# Ignore original swellquery SVG (we keep the React component)
-front/src/app/components/figma/swellquery-icon.svg
+# Ignore original swelldata SVG (we keep the React component)
+front/src/app/components/figma/swelldata-icon.svg

@@ -276,7 +276,7 @@ export function ChatMessage({ message, onSuggestionClick }: ChatMessageProps) {
           </div>
         ) : (
             <div className="size-7 rounded-full bg-white border border-slate-200 flex items-center justify-center p-1">
-            <SwellLogo className="size-full object-contain" ariaLabel="SwellQuery" />
+            <SwellLogo className="size-full object-contain" ariaLabel="SwellData" />
           </div>
         )}
       </div>
@@ -285,7 +285,7 @@ export function ChatMessage({ message, onSuggestionClick }: ChatMessageProps) {
       <div className="flex-1 min-w-0 space-y-2">
         <div className="flex items-center gap-2">
           <span className="text-xs font-semibold text-slate-700">
-            {isUser ? 'Você' : 'SwellQuery'}
+            {isUser ? 'Você' : 'SwellData'}
           </span>
           {!isUser && message.mode && message.mode !== 'normal' && (
             <ModeBadge mode={message.mode} />

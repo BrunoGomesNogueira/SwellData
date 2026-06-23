@@ -183,10 +183,10 @@ export function Dashboard({ onQuestionClick }: DashboardProps) {
     <div className="h-full flex flex-col items-center justify-center px-6 py-8 gap-8">
       {/* Header */}
       <div className="text-center space-y-3">
-        <div className="size-14 rounded-2xl bg-[#003366] flex items-center justify-center p-2.5 mx-auto">
-          <SwellLogo className="size-full object-contain" ariaLabel="SwellQuery" />
+        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-white shadow-sm">
+          <SwellLogo className="h-full w-full object-contain" ariaLabel="SwellData" />
         </div>
-        <h2 className="text-xl font-semibold text-slate-900">SwellQuery</h2>
+        <h2 className="text-xl font-semibold text-slate-900">SwellData</h2>
         <p className="text-sm text-slate-500 max-w-xs">
           Visão geral da sua base. Clique em qualquer card para explorar.
         </p>

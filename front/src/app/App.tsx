@@ -138,7 +138,7 @@ const handleExport = async () => {
                 {isLoading && (
                   <div className="flex gap-3 px-6 py-5 bg-slate-50/70">
                     <div className="size-7 rounded-full bg-white border border-slate-200 flex items-center justify-center p-1 flex-shrink-0">
-                      <SwellLogo className="size-full object-contain" ariaLabel="SwellQuery" />
+                      <SwellLogo className="size-full object-contain" ariaLabel="SwellData" />
                     </div>
                     <div className="flex items-center gap-2 text-slate-400 text-sm mt-0.5">
                       <Loader2 className="size-3.5 animate-spin" />
